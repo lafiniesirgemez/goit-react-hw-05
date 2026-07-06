@@ -1,0 +1,11 @@
+.homePage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fffdf1;
+  width: 100%;
+  min-height: 100vh;
+}
+.title {
+  color: #2563eb;
+}

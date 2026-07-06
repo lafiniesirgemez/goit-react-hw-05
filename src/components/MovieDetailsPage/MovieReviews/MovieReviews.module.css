@@ -1,0 +1,48 @@
+.reviewsSection {
+  margin-top: 20px;
+}
+
+.reviewsList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* İncelemeler arası boşluk */
+}
+
+.reviewItem {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 5px solid#2563eb; /* Butonlarınla uyumlu renk vurgusu */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.author {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.content {
+  margin: 0;
+  line-height: 1.6; /* Satır aralığı okumayı kolaylaştırır */
+  color: #555;
+  font-size: 15px;
+  /* Çok uzun yorumlar için isteğe bağlı kısıtlama (overflow): */
+  white-space: pre-line; /* Metindeki paragraf boşluklarını korur */
+}
+
+.status {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.error {
+  padding: 20px;
+  text-align: center;
+  color: #e74c3c;
+  font-weight: bold;
+}
